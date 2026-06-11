@@ -63,5 +63,7 @@ link do notebook ML https://notebooklm.google.com/notebook/393e81b3-fac9-4a6f-ac
 vídeo resumo sobre objetivo das músicas no notebook ml 
 https://notebooklm.google.com/notebook/393e81b3-fac9-4a6f-ac92-48414c4b8323/artifact/b78efe7d-1e6e-4b8c-aedc-a81e3e250c61?utm_source=nlm_web_share&utm_medium=google_oo&utm_campaign=art_share_1&utm_content=&utm_smc=nlm_web_share_google_oo_art_share_1_
 
+vídeo musical no kaiwai 
 
+https://k.kwai.com/p/kaypqC88
 
